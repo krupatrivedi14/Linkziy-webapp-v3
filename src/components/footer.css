@@ -1,0 +1,25 @@
+footer{border-top:1.5px solid var(--border);padding:70px 0 30px;background:var(--navy);color:#fff}
+footer h5{color:rgba(255,255,255,0.5)}
+footer .nav-logo{color:#fff}
+.foot-top{display:grid;grid-template-columns:1.6fr repeat(5,1fr);gap:32px;margin-bottom:56px}
+.foot-brand p{font-size:13.5px;color:rgba(255,255,255,0.55);margin:16px 0 24px;max-width:280px;line-height:1.6}
+.foot-news{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:14px;padding:16px}
+.foot-news .t{font-size:12.5px;font-weight:700;margin-bottom:2px;color:#fff}
+.foot-news .d{font-size:11.5px;color:rgba(255,255,255,0.5);margin-bottom:10px}
+.foot-news form{display:flex;gap:6px}
+.foot-news input{flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:9px 11px;color:#fff;font-size:12.5px}
+.foot-news input::placeholder{color:rgba(255,255,255,0.4)}
+.foot-news button{background:var(--mint);color:var(--navy);font-weight:700;font-size:12px;padding:0 14px;border-radius:8px;height:34px}
+.foot-social{display:flex;gap:10px;margin-top:16px}
+.foot-social a{width:32px;height:32px;border:1px solid rgba(255,255,255,0.2);border-radius:8px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.6);transition:all .2s}
+.foot-social a:hover{color:var(--mint);border-color:var(--mint)}
+.foot-col h5{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:16px}
+.foot-col a{display:block;font-size:13.5px;color:rgba(255,255,255,0.7);margin-bottom:11px;transition:color .2s}
+.foot-col a:hover{color:var(--mint)}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;border-top:1px solid rgba(255,255,255,0.14);flex-wrap:wrap;gap:14px}
+.foot-bottom p{font-size:12.5px;color:rgba(255,255,255,0.45)}
+.foot-legal{display:flex;gap:20px;flex-wrap:wrap}
+.foot-legal a{font-size:12.5px;color:rgba(255,255,255,0.45)}
+.foot-legal a:hover{color:var(--mint)}
+@media (max-width:1080px){.foot-top{grid-template-columns:1fr 1fr 1fr}}
+@media (max-width:720px){.foot-top{grid-template-columns:1fr 1fr;gap:28px}}

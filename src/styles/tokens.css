@@ -1,0 +1,38 @@
+:root{
+  --bg:#F2F1EA;
+  --bg-soft:#EAE8DE;
+  --surface:#FFFFFF;
+  --surface-2:#F7F6F0;
+  --surface-3:#EDEBE1;
+  --border:rgba(46,44,72,0.14);
+  --border-strong:rgba(46,44,72,0.26);
+  --ink:#2E2C48;
+  --text:#2E2C48;
+  --text-muted:#66647A;
+  --text-dim:#9B99A8;
+  --navy:#312F4B;
+  --navy-2:#201F35;
+  --mint:#2FE6A6;
+  --mint-2:#16C98D;
+  --mint-soft:rgba(47,230,166,0.18);
+  --success:#16C98D;
+  --warn:#F5A623;
+  --danger:#E8536B;
+  --radius-sm:10px;
+  --radius-md:18px;
+  --radius-lg:28px;
+  --font-display:'Bricolage Grotesque',sans-serif;
+  --font-body:'Manrope',sans-serif;
+  --font-mono:'Space Mono',monospace;
+  --ease:cubic-bezier(.16,.84,.44,1);
+  --nav-h:76px;
+}
+
+/* legacy aliases so existing component styles retheme automatically */
+:root{
+  --accent:var(--mint);
+  --accent-2:var(--mint-2);
+  --accent-soft:var(--mint-soft);
+  --primary:var(--navy);
+  --primary-2:var(--navy-2);
+}
